@@ -1,0 +1,94 @@
+---
+title: "RSMT Influencer Engagement Analysis"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    controls: true
+    progress: true
+    center: true
+    smaller: true
+---
+
+<style>
+
+.reveal h1 {
+  color: #1f5f73;
+  font-size: 2.4rem;
+}
+
+.reveal h2 {
+  color: #1f5f73;
+  font-size: 1.9rem;
+}
+
+.reveal p,
+.reveal li {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.reveal img {
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.highlight-box {
+  background-color: #f5f7fa;
+  padding: 20px;
+  border-left: 5px solid #1f5f73;
+  border-radius: 10px;
+}
+
+</style>
+
+# RSMT Influencer Engagement Analysis
+
+### Karima Ajahiou
+
+Marketing Analytics Portfolio Project
+
+## Project Overview
+
+- Analyzed engagement across RSMT Instagram posts featuring fighters and event promotions
+- Focused on interaction metrics including likes, comments, and engagement activity
+- Used Excel and Tableau to organize and visualize engagement data
+- Explored how content strategy and fighter visibility influenced engagement outcomes
+
+## Project Goals
+
+- Analyze engagement performance across selected Instagram posts
+- Compare audience interaction between featured fighters
+- Identify trends tied to audience familiarity and content style
+- Develop dashboards to support future marketing decisions
+
+## Engagement Dashboard
+
+![](images/engagement-ranking.png)
+
+## Comment Activity Analysis
+
+![](images/comment-ranking.png)
+
+## Follower & Engagement Comparison
+
+![](images/follower-comparison.png){width=70%}
+
+## Key Findings
+
+::: {.highlight-box}
+
+- Fighter popularity strongly influenced engagement performance
+- Some fighters generated high engagement despite smaller follower counts
+- Posts featuring recognizable fighters produced stronger interaction levels
+- Visual storytelling improved audience engagement outcomes
+
+:::
+
+## Strategic Recommendations
+
+- Prioritize fighter-focused content strategies
+- Increase engagement-driven visual storytelling
+- Expand influencer collaboration opportunities
+- Continue using analytics to guide content strategy decisions

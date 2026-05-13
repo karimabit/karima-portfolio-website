@@ -1,0 +1,296 @@
+---
+title: "Marketing Analytics"
+page-layout: full
+format:
+  html:
+    toc: true
+    toc-location: right
+---
+
+<style>
+
+.main-container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 20px 40px;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f5f73;
+  margin-bottom: 15px;
+}
+
+.project-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f5f73;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #3f7d8d;
+  margin-top: 50px;
+  margin-bottom: 18px;
+}
+
+.project-image img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.project-text {
+  font-size: 1.03rem;
+  line-height: 1.9;
+  color: #2d2d2d;
+  max-width: 900px;
+}
+
+.project-list li {
+  margin-bottom: 14px;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.insight-box {
+  background-color: #f7f9fb;
+  border-left: 5px solid #1f5f73;
+  padding: 24px;
+  border-radius: 10px;
+  margin-top: 25px;
+  margin-bottom: 35px;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 25px;
+}
+
+.chart-grid img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.small-chart {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.presentation-box {
+  background-color: #f5f7fa;
+  padding: 28px;
+  border-radius: 12px;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.presentation-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 22px;
+  background-color: #1f5f73;
+  color: white !important;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.presentation-button:hover {
+  background-color: #174c5b;
+}
+
+hr {
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 900px) {
+
+  .chart-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+</style>
+
+<div class="main-container">
+
+<div class="page-title">
+
+Marketing Analytics
+
+</div>
+
+<div class="project-title">
+
+RSMT Influencer Engagement Analysis
+
+</div>
+
+<hr>
+
+<div class="project-image">
+
+<img src="images/rsmt-banner.png">
+
+</div>
+
+<div class="section-title">
+
+Project Overview
+
+</div>
+
+<div class="project-text">
+
+This project analyzed audience engagement across Rising Stars Muay Thai (RSMT) Instagram content featuring fighters, event promotions, and influencer-related posts. Due to limitations involving direct UTM tracking implementation, the analysis pivoted toward evaluating engagement performance using Instagram interaction metrics including likes, comments, and audience activity.
+
+The project explored how fighter popularity, content style, and audience familiarity influenced engagement performance. Engagement datasets were organized and analyzed using Excel and Tableau to support strategic marketing recommendations and influencer campaign planning.
+
+</div>
+
+<div class="section-title">
+
+Project Goals
+
+</div>
+
+<ul class="project-list">
+
+<li>
+Analyze engagement performance across selected RSMT Instagram posts.
+</li>
+
+<li>
+Compare audience interaction levels between featured fighters.
+</li>
+
+<li>
+Identify engagement trends tied to content strategy and fighter visibility.
+</li>
+
+<li>
+Develop visual dashboards to support future influencer marketing decisions.
+</li>
+
+</ul>
+
+<div class="section-title">
+
+My Contributions
+
+</div>
+
+<ul class="project-list">
+
+<li>
+Collected and organized engagement metrics from RSMT Instagram content.
+</li>
+
+<li>
+Prepared datasets for visualization and comparative engagement analysis.
+</li>
+
+<li>
+Analyzed fighter engagement trends and audience interaction patterns.
+</li>
+
+<li>
+Created visual dashboards and presentation materials to communicate insights.
+</li>
+
+<li>
+Developed strategic recommendations for future influencer campaigns.
+</li>
+
+</ul>
+
+<div class="section-title">
+
+Engagement Analysis Dashboard
+
+</div>
+
+<div class="chart-grid">
+
+<img src="images/engagement-ranking.png">
+
+<img src="images/comment-ranking.png">
+
+</div>
+
+<div class="section-title">
+
+Follower & Engagement Comparison
+
+</div>
+
+<div class="project-image small-chart">
+
+<img src="images/follower-comparison.png">
+
+</div>
+
+<div class="insight-box">
+
+<p><strong>Key Insight:</strong> Fighter popularity and audience familiarity appeared to significantly influence engagement performance across promotional posts.</p>
+
+<p><strong>Observation:</strong> Some fighters generated disproportionately strong engagement relative to follower count, suggesting that audience interaction quality was not solely dependent on audience size.</p>
+
+<p><strong>Strategic Finding:</strong> Posts emphasizing recognizable fighters and stronger visual storytelling consistently produced higher engagement and comment activity.</p>
+
+</div>
+
+<div class="section-title">
+
+RevealJS Presentation
+
+</div>
+
+<div class="presentation-box">
+
+<div class="project-text">
+
+This project presentation was developed using Quarto RevealJS to communicate engagement findings, audience insights, influencer strategy recommendations, and marketing analytics visualizations in an interactive presentation format.
+
+</div>
+
+<iframe
+src="presentation.html"
+width="100%"
+height="650"
+style="border:none; border-radius:12px; margin-top:20px;">
+</iframe>
+
+<div style="margin-top:20px;">
+<a href="presentation.html" class="presentation-button">
+Open Presentation Fullscreen
+</a>
+</div>
+
+</div>
+
+<div class="section-title">
+
+Project Outcome
+
+</div>
+
+<div class="project-text">
+
+This project demonstrated how marketing analytics, social engagement analysis, and audience behavior insights can support more strategic digital marketing decisions. By combining engagement analysis with visualization dashboards and strategic recommendations, the project highlights how data-driven marketing can improve campaign planning and audience targeting.
+
+</div>
+
+</div>
